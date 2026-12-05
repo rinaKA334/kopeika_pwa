@@ -302,7 +302,7 @@
     <div class="greeting">Привет!</div>
 
     <div class="balance-section">
-      <div class="balance-amount" id="balanceAmount">12 480 ₽</div>
+      <div class="balance-amount" id="balanceAmount">0 ₽</div>
       <div class="balance-label">потрачено за этот месяц</div>
       <div class="progress-container">
         <div class="progress-bar">
@@ -318,57 +318,6 @@
     </div>
 
     <div class="templates-grid" id="templatesGrid">
-
-      <!-- Квартира (дом) -->
-      <div class="template-card" data-template="apartment" data-amount="65000" data-category="Квартира">
-        <div class="template-amount">-65000₽</div>
-        <div class="template-divider"></div>
-        <div class="template-icon">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M33 26.25H3M33 26.25V31.5M33 26.25V24C33 21.171 33 19.758 32.121 18.879C31.242 18 29.829 18 27 18H9C6.171 18 4.758 18 3.879 18.879C3 19.758 3 21.171 3 24V26.25M3 26.25V31.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#25282E"/>
-          <path d="M24 18V15.927C24 15.165 23.8635 14.9115 23.16 14.6115C21.6945 13.986 19.917 13.5 18 13.5C16.083 13.5 14.3055 13.986 12.84 14.61C12.138 14.91 12 15.165 12 15.927V18" stroke-width="1.5" stroke-linecap="round" stroke="#25282E"/>
-          <path d="M30 18V11.04C30 10.0035 30 9.48454 29.745 8.99554C29.487 8.50504 29.1225 8.25154 28.392 7.74454C25.3416 5.62515 21.7144 4.4927 18 4.50004C14.1345 4.50004 10.551 5.70004 7.608 7.74454C6.8775 8.25154 6.513 8.50504 6.2565 8.99554C6 9.48604 6 10.0035 6 11.04V18" stroke-width="1.5" stroke-linecap="round" stroke="#25282E"/>
-          </svg>
-        </div>
-        <div class="template-name">Квартира</div>
-      </div>
-
-      <!-- Продукты (корзина) -->
-      <div class="template-card" data-template="groceries" data-amount="500" data-category="Продукты">
-        <div class="template-amount">-500₽</div>
-        <div class="template-divider"></div>
-        <div class="template-icon">
-          <svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M3.85417 13.1038H9.25M3.85417 13.1038L5.64713 23.8739C6.26225 27.5647 6.57058 29.4116 7.86558 30.5093C9.1575 31.6038 11.0291 31.6038 14.7722 31.6038H14.7722H22.2278C25.9694 31.6038 27.8394 31.6038 29.1344 30.5077C30.4262 29.413 30.7339 27.5709 31.349 23.888L31.3513 23.8739L33.1458 13.1038M3.85417 13.1038H2.3125M9.25 13.1038H27.75M9.25 13.1038L13.875 5.39551M27.75 13.1038L23.125 5.39551M33.1458 13.1038H34.6875M18.5 19.2705V25.4372M24.6667 19.2705V25.4372M12.3333 19.2705V25.4372" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#25282E"/>
-          </svg>
-        </div>
-        <div class="template-name">Продукты</div>
-      </div>
-
-      <!-- Такси (машина) -->
-      <div class="template-card" data-template="taxi" data-amount="1083" data-category="Такси">
-        <div class="template-amount">-1083₽</div>
-        <div class="template-divider"></div>
-        <div class="template-icon">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7.74578 19.0198L7.615 19.5433C7.56 19.7583 7.53333 19.8667 7.49167 19.97L7.47333 20.015C7.43 20.1167 7.37333 20.2133 7.25667 20.4033L7.25296 20.4095C6.19376 22.1771 5.66299 23.0628 5.365 24.0367C5.32167 24.1789 5.28167 24.3222 5.245 24.4667C5 25.455 5 26.4883 5 28.555V31.6667C5 33.2383 5 34.0233 5.48833 34.5117C5.97667 35 6.76167 35 8.33333 35C9.905 35 10.69 35 11.1783 34.5117C11.6667 34.0233 11.6667 33.2383 11.6667 31.6667V30.8333H28.3333V31.6667C28.3333 33.2383 28.3333 34.0233 28.8217 34.5117C29.31 35 30.095 35 31.6667 35C33.2383 35 34.0233 35 34.5117 34.5117C35 34.0233 35 33.2383 35 31.6667V28.555C35 26.4883 35 25.455 34.755 24.4667C34.7183 24.3211 34.6783 24.1778 34.635 24.0367C34.3367 23.0617 33.805 22.175 32.7433 20.405C32.6267 20.2133 32.57 20.1167 32.5267 20.015C32.4678 19.8609 32.4204 19.7027 32.385 19.5417L32.2545 19.0197M7.74578 19.0198L8.10667 17.575C9.015 13.9367 9.47 12.1183 10.8267 11.0583C12.1833 10 14.0583 10 17.8083 10H22.1917C25.9417 10 27.8167 10 29.1733 11.0583C30.5282 12.1169 30.9821 13.9318 31.8897 17.5605L31.8933 17.575L32.2545 19.0197M7.74578 19.0198L8.33333 19.1667H31.6667L32.2545 19.0197M7.74578 19.0198L5 18.3333M32.2545 19.0197L35 18.3333M5.83333 25H8.33333M31.6667 25H34.1667M13.3333 25H26.6667M25 10L24.8517 9.11C24.53 7.18167 24.3683 6.21667 23.7083 5.63L23.62 5.55667C22.9333 5 21.955 5 20 5C18.045 5 17.0667 5 16.38 5.55667L16.2917 5.63C15.6307 6.21609 15.4703 7.1781 15.1493 9.10431L15.1483 9.11L15 10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
-            </svg>
-        </div>
-        <div class="template-name">Такси</div>
-      </div>
-
-      <!-- Кофе (чашка) -->
-      <div class="template-card" data-template="coffee" data-amount="360" data-category="Кофе">
-        <div class="template-amount">-360₽</div>
-        <div class="template-divider"></div>
-        <div class="template-icon">
-          <svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M20.0415 8.70907C15.6601 4.32765 9.57051 3.31324 6.44092 6.44282M6.44092 6.44282C3.31134 9.5724 4.3273 15.6604 8.70717 20.0419M6.44092 6.44282C6.81863 8.3329 8.82126 12.4476 13.8101 13.8074M14.2001 30.5082C17.416 33.7242 23.6752 32.682 28.1784 28.1788C32.6797 23.676 33.7236 17.4191 30.5072 14.2014M30.5072 14.2014C30.5069 14.2011 30.5066 14.2008 30.5063 14.2005M30.5072 14.2014C30.5069 14.2011 30.5066 14.2008 30.5063 14.2005M30.5072 14.2014C30.508 14.2021 30.5087 14.2028 30.5094 14.2036M14.2017 30.5098C14.2006 30.5088 14.1996 30.5077 14.1986 30.5067C10.9864 27.2883 12.0294 21.0333 16.5311 16.5315C21.0329 12.0313 27.288 10.9868 30.5063 14.2005M30.5063 14.2005C28.5669 14.5874 24.3335 16.6456 22.9352 21.7701C20.9388 29.093 16.528 29.7297 14.1986 30.5067" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#25282E"/>
-          </svg>
-        </div>
-        <div class="template-name">Кофе</div>
-      </div>
-
     </div>
 
     <div class="transactions-header">
@@ -404,7 +353,7 @@
     <path d="M3.5 9.91671H17.5C20.7993 9.91671 22.4502 9.9167 23.4745 10.9422C24.5 11.9665 24.5 13.6174 24.5 16.9167V18.0834C24.5 21.3827 24.5 23.0335 23.4745 24.0579C22.4502 25.0834 20.7993 25.0834 17.5 25.0834H10.5C7.20067 25.0834 5.54984 25.0834 4.5255 24.0579C3.5 23.0335 3.5 21.3827 3.5 18.0834V9.91671ZM3.5 9.91671C3.49929 9.61514 3.58208 9.31927 3.7392 9.06186C3.89632 8.80446 4.12163 8.59558 4.39017 8.45837L14.7618 3.12437C15.0482 2.97692 15.3677 2.90559 15.6896 2.91725C16.0115 2.9289 16.325 3.02314 16.6 3.19091C16.875 3.35868 17.1022 3.59435 17.2598 3.87527C17.4174 4.15619 17.5001 4.47292 17.5 4.79504V9.91437" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
     <path d="M20.4168 18.0837C20.5715 18.0837 20.7199 18.0222 20.8293 17.9128C20.9387 17.8034 21.0002 17.655 21.0002 17.5003C21.0002 17.3456 20.9387 17.1972 20.8293 17.0878C20.7199 16.9784 20.5715 16.917 20.4168 16.917M20.4168 18.0837C20.2621 18.0837 20.1137 18.0222 20.0044 17.9128C19.895 17.8034 19.8335 17.655 19.8335 17.5003C19.8335 17.3456 19.895 17.1972 20.0044 17.0878C20.1137 16.9784 20.2621 16.917 20.4168 16.917M20.4168 18.0837V16.917" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
     </svg>
-    <span id="walletBalance">17 520 ₽</span>
+    <span id="walletBalance">0 ₽</span>
   </div>
 
   <!-- Главная (домик) -->
@@ -576,40 +525,42 @@
   </div>
 </div>
 
+<!-- ===== БАЗА ДАННЫХ (localStorage, порядок важен) ===== -->
+<script src="db/schema.js"></script>
+<script src="db/migrate.js"></script>
+<script src="db/db.js"></script>
 <script>
+  'use strict';
 
-  // ===== СОСТОЯНИЕ ПРИЛОЖЕНИЯ =====
-  const APP_STATE_KEY = 'kopeechka_app_state';
-  const getDefaultTemplates = () => ([
-    { amount: 65000, category: 'Квартира' },
-    { amount: 500, category: 'Продукты' },
-    { amount: 1083, category: 'Такси' }
-  ]);
-  const EMPTY_STATE = { totalSpent: 0, monthlyLimit: null, walletBalance: 0, transactions: [], templates: [] };
-  function readAppState() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(APP_STATE_KEY) || 'null');
-      if (saved && typeof saved === 'object') {
-        return { ...EMPTY_STATE, ...saved, transactions: Array.isArray(saved.transactions) ? saved.transactions : [], templates: Array.isArray(saved.templates) ? saved.templates : [] };
-      }
-      // Миграция кошелька пользователей предыдущей версии приложения.
-      const user = JSON.parse(localStorage.getItem('kopeechka_user') || 'null');
-      return { ...EMPTY_STATE, walletBalance: Number(user?.walletBalance) || 0, templates: getDefaultTemplates() };
-    } catch (error) {
-      console.warn('Не удалось прочитать сохранённые данные', error);
-      return { ...EMPTY_STATE };
+  // ============================================================
+  //  Всё состояние живёт в БД (db/*.js → localStorage['kopeechka_db']).
+  //  Здесь нет своего state: интерфейс рисуется из DB.get() в render().
+  // ============================================================
+  const S = window.DB_SCHEMA;
+  const normalizeCategory = window.DB_MIGRATE.normalizeCategory;
+
+  // Любая запись в БД может упасть (хранилище переполнено/заблокировано) — не молчим.
+  function tryDB(fn) {
+    try { return fn(); }
+    catch (error) {
+      console.error('[DB]', error);
+      window.alert('Не удалось сохранить данные. Проверьте, что в браузере разрешено хранилище.');
+      return null;
     }
   }
-  let state = readAppState();
-  if (!Array.isArray(state.templates) || !state.templates.length) {
-    state.templates = getDefaultTemplates();
-  }
-  function persistAppState() {
-    localStorage.setItem(APP_STATE_KEY, JSON.stringify(state));
+
+  // Первое обращение создаёт БД (или мигрирует из старого формата).
+  const initialUser = DB.get().user;
+  if (!initialUser.username) {
+    tryDB(() => DB.setUser({ username: 'user' + Math.floor(Math.random() * 9000 + 1000) }));
   }
 
-  // ===== КОНСТАНТЫ ИКОНОК ТРАНЗАКЦИЙ =====
-  // ВНИМАНИЕ! Форма записи свг выглядит вот так: icon: '<svg...>\n'+'<path...>\n'+'<svg>\n'. можно в целом без +, но нужно не забывать про \n
+  function getDefaultWallet(db = DB.get()) {
+    return db.wallets.find(w => w.isDefault) || db.wallets[0];
+  }
+
+  // ===== ИКОНКИ КАТЕГОРИЙ =====
+  // Названия категорий берём из схемы (DB_SCHEMA.CATEGORIES), здесь — только SVG.
   const categories = {
       entertainment: {label: 'Развлечения', icon: '<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">\n' +
       '<path d="M9.43018 18.3363L6.98019 23.8497C3.88685 30.8063 2.34185 34.2847 4.03018 35.973C5.71692 37.6597 9.18693 36.1176 16.1304 33.0318L16.1502 33.023L21.6669 30.5697L21.676 30.5656C25.8649 28.7033 27.9604 27.7717 28.2935 25.9747C28.6269 24.1763 27.0035 22.553 23.7569 19.308L20.6935 16.243C17.4485 12.9963 15.8252 11.373 14.0269 11.708C12.2298 12.0411 11.2982 14.1366 9.43593 18.3255L9.43185 18.3347M10.8335 17.4997L22.5002 29.1663M7.50019 25.833L14.1669 32.4997M26.6669 13.333L31.6669 8.33301M36.4602 9.99968H36.2519M34.7935 22.083H34.5852M30.2102 3.74967H30.0002M18.5435 5.41634H18.3335M23.6635 3.33301C24.3302 4.44467 24.8602 7.33301 21.6685 9.99968M36.6669 16.338C35.5569 15.6713 32.6669 15.1397 30.0002 18.333M36.6669 9.99968C36.6669 10.1102 36.623 10.2162 36.5448 10.2943C36.4667 10.3724 36.3607 10.4163 36.2502 10.4163C36.1397 10.4163 36.0337 10.3724 35.9556 10.2943C35.8774 10.2162 35.8335 10.1102 35.8335 9.99968C35.8335 9.88917 35.8774 9.78319 35.9556 9.70505C36.0337 9.62691 36.1397 9.58301 36.2502 9.58301C36.3607 9.58301 36.4667 9.62691 36.5448 9.70505C36.623 9.78319 36.6669 9.88917 36.6669 9.99968ZM35.0019 22.083C35.0019 22.1935 34.958 22.2995 34.8798 22.3776C34.8017 22.4558 34.6957 22.4997 34.5852 22.4997C34.4747 22.4997 34.3687 22.4558 34.2906 22.3776C34.2124 22.2995 34.1685 22.1935 34.1685 22.083C34.1685 21.9725 34.2124 21.8665 34.2906 21.7884C34.3687 21.7102 34.4747 21.6663 34.5852 21.6663C34.6957 21.6663 34.8017 21.7102 34.8798 21.7884C34.958 21.8665 35.0019 21.9725 35.0019 22.083ZM30.4169 3.74967C30.4169 3.86018 30.373 3.96616 30.2948 4.0443C30.2167 4.12244 30.1107 4.16634 30.0002 4.16634C29.8897 4.16634 29.7837 4.12244 29.7056 4.0443C29.6274 3.96616 29.5835 3.86018 29.5835 3.74967C29.5835 3.63917 29.6274 3.53319 29.7056 3.45505C29.7837 3.37691 29.8897 3.33301 30.0002 3.33301C30.1107 3.33301 30.2167 3.37691 30.2948 3.45505C30.373 3.53319 30.4169 3.63917 30.4169 3.74967ZM18.7502 5.41634C18.7502 5.52685 18.7063 5.63283 18.6281 5.71097C18.55 5.78911 18.444 5.83301 18.3335 5.83301C18.223 5.83301 18.117 5.78911 18.0389 5.71097C17.9608 5.63283 17.9169 5.52685 17.9169 5.41634C17.9169 5.30583 17.9608 5.19985 18.0389 5.12171C18.117 5.04357 18.223 4.99967 18.3335 4.99967C18.444 4.99967 18.55 5.04357 18.6281 5.12171C18.7063 5.19985 18.7502 5.30583 18.7502 5.41634Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>\n' +
@@ -645,36 +596,18 @@
       coffee: { label: "Кофе", icon: "<svg fill=\"none\" height=\"37\" viewbox=\"0 0 37 37\" width=\"37\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20.0415 8.70907C15.6601 4.32765 9.57051 3.31324 6.44092 6.44282M6.44092 6.44282C3.31134 9.5724 4.3273 15.6604 8.70717 20.0419M6.44092 6.44282C6.81863 8.3329 8.82126 12.4476 13.8101 13.8074M14.2001 30.5082C17.416 33.7242 23.6752 32.682 28.1784 28.1788C32.6797 23.676 33.7236 17.4191 30.5072 14.2014M30.5072 14.2014C30.5069 14.2011 30.5066 14.2008 30.5063 14.2005M30.5072 14.2014C30.5069 14.2011 30.5066 14.2008 30.5063 14.2005M30.5072 14.2014C30.508 14.2021 30.5087 14.2028 30.5094 14.2036M14.2017 30.5098C14.2006 30.5088 14.1996 30.5077 14.1986 30.5067C10.9864 27.2883 12.0294 21.0333 16.5311 16.5315C21.0329 12.0313 27.288 10.9868 30.5063 14.2005M30.5063 14.2005C28.5669 14.5874 24.3335 16.6456 22.9352 21.7701C20.9388 29.093 16.528 29.7297 14.1986 30.5067\" stroke=\"#25282E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path>\n</svg>" },
   }
   const default_icon = '<svg width="24" height="24" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">\n'+'<path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/>'+'</svg>'
+  categories.telecom = { label: 'Телесвязь / Интернет', icon: '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">\n' +
+      '<path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#25282E"/>\n' +
+      '</svg>\n' };
 
-  // ===== КОНСТАНТЫ МЕСЯЦЕВ =====
-  const MONTHS = ['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
+  const resolveCategoryKey = normalizeCategory;
 
-  // Функция задачи времени
-  function formatNow() {
-      const n = new Date();
-      const hh = String(n.getHours()).padStart(2, '0');
-      const mm = String(n.getMinutes()).padStart(2, '0');
-      return `${n.getDate()} ${MONTHS[n.getMonth()]}, ${hh}:${mm}`;
-  }
-
-  // Функция определения ключа-категории
-  function resolveCategoryKey(value) {
-      if (!value) return 'other';
-      const aliases = { home: 'apartment', housing: 'apartment' };
-      if (aliases[value]) return aliases[value];
-      if (categories[value]) return value; // уже ключ
-      const found = Object.keys(categories).find(k => categories[k].label === value);
-      return found ?? 'other';              // неизвестное -> "Другое"
-  }
-
-  // Функция получения иконки
   function getCategoryIcon(value) {
-      return categories[resolveCategoryKey(value)]?.icon ?? default_icon;
+    return categories[resolveCategoryKey(value)]?.icon ?? default_icon;
   }
 
-  // Функция получения лейбла/названия категории
   function getCategoryLabel(value) {
-      return categories[resolveCategoryKey(value)]?.label ?? 'Другое';
+    return S.CATEGORIES[resolveCategoryKey(value)]?.label ?? 'Другое';
   }
 
   // Иконки категорий используют единый набор SVG для шаблонов, операций и выбора категории.
@@ -687,79 +620,126 @@
   }
   hydrateCategoryOptionIcons();
 
+  // ===== ФОРМАТИРОВАНИЕ =====
+  const MONTHS = ['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
 
-  // Замена спецcимволов html их кодами (на всякий)
+  function formatTxDate(iso) {
+    const n = new Date(iso);
+    if (isNaN(n)) return '';
+    const hh = String(n.getHours()).padStart(2, '0');
+    const mm = String(n.getMinutes()).padStart(2, '0');
+    return `${n.getDate()} ${MONTHS[n.getMonth()]}, ${hh}:${mm}`;
+  }
+
   function escapeHtml(s) {
-      return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
 
-  // Форматирование числа с пробелами
+  function formatInt(digits) {
+    return digits.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+
+  // Число с пробелами; копейки показываем только если они есть.
   function formatNumber(num) {
-    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    const n = Math.round((Number(num) || 0) * 100) / 100;
+    const [int, dec] = Math.abs(n).toString().split('.');
+    return (n < 0 ? '-' : '') + formatInt(int) + (dec ? '.' + dec.padEnd(2, '0') : '');
   }
 
-  // Обновление интерфейса
-  function updateUI() {
-    document.getElementById('balanceAmount').textContent = formatNumber(state.totalSpent) + ' ₽';
-    document.getElementById('walletBalance').textContent = formatNumber(state.walletBalance) + ' ₽';
-    const pct = state.monthlyLimit > 0 ? Math.min((state.totalSpent / state.monthlyLimit) * 100, 100) : 0;
-    document.getElementById('progressFill').style.width = pct + '%';
-    const limitButton = document.getElementById('monthlyLimitButton');
-    if (limitButton) limitButton.textContent = state.monthlyLimit > 0
-      ? 'Лимит ' + formatNumber(state.monthlyLimit) + ' ₽' : 'Задать лимит';
-    persistAppState();
-    renderTransactions();
-    renderTemplates();
-    syncCurrentWalletUI();
-  }
-
-  // Добавление транзакций
-  function addTransaction({ category, amount, note = '' }) {
-      if (!(amount > 0)) return;
-      state.totalSpent += amount;
-      state.walletBalance = Math.max(0, state.walletBalance - amount);
-      state.transactions.unshift({
-          category: resolveCategoryKey(category),
-          date: formatNow(),
-          note,
-          amount
-      });
-      updateUI();
-  }
-
-  let templateCategoryKey = 'other';
-  let addCategoryKey = null;
-  let templateOverlayMode = 'use';
-
-  function syncCurrentWalletUI() {
-    const walletText = `Основной · ${formatNumber(state.walletBalance)} ₽`;
-    const field = document.getElementById('addWalletField');
-    if (field) field.querySelector('.form-field-text').textContent = 'Основной';
-    const addWalletDropdown = document.getElementById('addWalletDropdown');
-    if (addWalletDropdown) {
-      addWalletDropdown.innerHTML = `<div class="wallet-option selected" data-wallet="main">${walletText}</div>`;
+  // ===== ВВОД СУММЫ (общая логика трёх клавиатур) =====
+  function keypadPress(value, key) {
+    if (key === '.') {
+      if (value.includes('.')) return value;
+      return (value === '' ? '0' : value) + '.';
     }
+    if (value === '0') return key;
+    const [int, dec] = value.split('.');
+    if (dec !== undefined && dec.length >= 2) return value;   // максимум 2 знака после точки
+    if (dec === undefined && int.length >= 9) return value;   // защита от переполнения
+    return value + key;
   }
 
-  function renderTemplates() {
+  function formatInput(value) {
+    const [int, dec] = (value || '0').split('.');
+    return formatInt(int || '0') + (dec !== undefined ? '.' + dec : '');
+  }
+
+  function parseAmount(value) {
+    const n = parseFloat(value);
+    return Number.isFinite(n) ? Math.round(n * 100) / 100 : 0;
+  }
+
+  // ===== РЕНДЕР ВСЕГО ИНТЕРФЕЙСА ИЗ БД =====
+  const COMPANION_IMAGES = {
+    'green-female': 'companion_green_female.png',
+    'green-male': 'companion_green_male.png',
+    'purple-male': 'companion_purple_male.png',
+    'purple-female': 'companion_purple_female.png'
+  };
+
+  function render() {
+    const db = DB.get();
+    const wallet = getDefaultWallet(db);
+    const spent = DB.monthSpent();
+    const limit = Number(db.settings.monthlyLimit) || 0;
+
+    document.getElementById('currentDate').textContent =
+      new Date().toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
+    document.getElementById('balanceAmount').textContent = formatNumber(spent) + ' ₽';
+    document.getElementById('walletBalance').textContent = formatNumber(wallet ? wallet.balance : 0) + ' ₽';
+
+    const pct = limit > 0 ? Math.min((spent / limit) * 100, 100) : 0;
+    document.getElementById('progressFill').style.width = pct + '%';
+    document.getElementById('monthlyLimitButton').textContent =
+      limit > 0 ? 'Лимит ' + formatNumber(limit) + ' ₽' : 'Задать лимит';
+
+    // Пользователь: приветствие, профиль, компаньон.
+    const user = db.user;
+    document.querySelector('.greeting').textContent = user.username ? `Привет, ${user.username}` : 'Привет!';
+    const profileName = document.querySelector('.profile-name');
+    if (profileName && user.username) profileName.textContent = user.username;
+    const characterImage = document.querySelector('.character-image');
+    const companionImg = COMPANION_IMAGES[user.companion] || COMPANION_IMAGES['green-female'];
+    if (characterImage) characterImage.style.backgroundImage = `url('${companionImg}')`;
+
+    renderTemplates(db);
+    renderTransactions(db);
+  }
+
+  // Шаблоны выбранных на онбординге категорий идут первыми (порядок в БД не меняем).
+  function templateRank(template, preferred) {
+    const key = resolveCategoryKey(template.categoryKey);
+    const group = S.CATEGORIES[key]?.group;
+    const idx = preferred.findIndex(p => p === key || (group && S.CATEGORIES[p]?.group === group));
+    return idx === -1 ? Infinity : idx;
+  }
+
+  function renderTemplates(db = DB.get()) {
     const grid = document.getElementById('templatesGrid');
-    if (!grid) return;
-    grid.innerHTML = state.templates.map((template, index) => {
-      const categoryKey = resolveCategoryKey(template.category);
+    const preferred = db.user.preferredCategories || [];
+    const sorted = db.templates
+      .map((t, i) => ({ t, i, rank: templateRank(t, preferred) }))
+      .sort((a, b) => (a.rank - b.rank) || (a.i - b.i) || 0)
+      .map(x => x.t);
+
+    grid.innerHTML = sorted.map(template => {
+      const key = resolveCategoryKey(template.categoryKey);
       return `
-        <div class="template-card" data-template-index="${index}" data-amount="${Number(template.amount) || 0}" data-category="${categoryKey}">
-          <div class="template-amount">-${formatNumber(Number(template.amount) || 0)}₽</div>
+        <div class="template-card" data-template-id="${escapeHtml(template.id)}">
+          <div class="template-amount">-${formatNumber(template.amount)}₽</div>
           <div class="template-divider"></div>
-          <div class="template-icon">${getCategoryIcon(categoryKey)}</div>
-          <div class="template-name">${getCategoryLabel(categoryKey)}</div>
+          <div class="template-icon">${getCategoryIcon(key)}</div>
+          <div class="template-name">${escapeHtml(getCategoryLabel(key))}</div>
         </div>`;
     }).join('');
 
     grid.querySelectorAll('.template-card').forEach(card => {
       card.addEventListener('click', () => {
+        const template = DB.get().templates.find(t => t.id === card.dataset.templateId);
+        if (!template) return;
         templateOverlayMode = 'use';
-        templateAmount = String(card.dataset.amount || '');
-        templateCategoryKey = resolveCategoryKey(card.dataset.category);
+        templateAmount = String(template.amount);
+        templateCategoryKey = resolveCategoryKey(template.categoryKey);
         updateTemplateDisplay();
         document.getElementById('templateCategoryText').textContent = getCategoryLabel(templateCategoryKey);
         selectCategoryInGrid('templateCategoryGrid', templateCategoryKey);
@@ -769,29 +749,65 @@
     });
   }
 
+  function renderTransactions(db = DB.get()) {
+    const list = document.getElementById('transactionList');
+    list.innerHTML = '';
+
+    if (!db.transactions.length) {
+      const empty = document.createElement('div');
+      empty.className = 'transactions-empty';
+      empty.textContent = 'Здесь пока пусто. Добавьте первую трату — она появится здесь.';
+      list.appendChild(empty);
+      return;
+    }
+
+    db.transactions.forEach(t => {
+      const noteStr = t.note ? ' · ' + escapeHtml(t.note) : '';
+      const item = document.createElement('div');
+      item.className = 'transaction-item';
+      item.dataset.id = t.id;
+      item.innerHTML = `
+        <div class="transaction-left">
+          <div class="transaction-icon">${getCategoryIcon(t.categoryKey)}</div>
+          <div class="transaction-info">
+            <h4>${escapeHtml(getCategoryLabel(t.categoryKey))}</h4>
+            <p>${formatTxDate(t.createdAt)}${noteStr}</p>
+          </div>
+        </div>
+        <div class="transaction-amount">-${formatNumber(t.amount)} ₽</div>
+      `;
+      list.appendChild(item);
+    });
+  }
+
+  // ===== ОВЕРЛЕИ: ШАБЛОН И ДОБАВЛЕНИЕ ТРАТЫ =====
+  const templateOverlay = document.getElementById('templateOverlay');
+  const addOverlay = document.getElementById('addOverlay');
+
+  let templateAmount = '';
+  let addAmount = '';
+  let templateCategoryKey = 'other';
+  let addCategoryKey = null;
+  let addWalletId = null;
+  let templateOverlayMode = 'use';   // 'use' — списать по шаблону, 'create' — создать шаблон
+
+  function openOverlay(overlay) { overlay.classList.add('active'); }
+  function closeOverlay(overlay) { overlay.classList.remove('active'); }
+
+  function updateTemplateDisplay() {
+    document.getElementById('templateAmountDisplay').textContent = formatInput(templateAmount) + ' ₽';
+  }
+
+  function updateAddDisplay() {
+    document.getElementById('addAmountDisplay').textContent = formatInput(addAmount) + ' ₽';
+  }
+
   function selectCategoryInGrid(gridId, categoryKey) {
     const grid = document.getElementById(gridId);
     if (!grid) return;
     grid.querySelectorAll('.category-option').forEach(option => {
-      option.classList.toggle('selected', resolveCategoryKey(option.dataset.category) === resolveCategoryKey(categoryKey));
-    });
-  }
-
-  function setupWalletDropdown(fieldId, dropdownId) {
-    const field = document.getElementById(fieldId);
-    const dropdown = document.getElementById(dropdownId);
-    if (!field || !dropdown) return;
-    field.addEventListener('click', (event) => {
-      event.stopPropagation();
-      dropdown.classList.toggle('show');
-    });
-    dropdown.addEventListener('click', (event) => {
-      const option = event.target.closest('.wallet-option');
-      if (!option) return;
-      dropdown.querySelectorAll('.wallet-option').forEach(item => item.classList.remove('selected'));
-      option.classList.add('selected');
-      field.querySelector('.form-field-text').textContent = 'Основной';
-      dropdown.classList.remove('show');
+      option.classList.toggle('selected',
+        !!categoryKey && resolveCategoryKey(option.dataset.category) === resolveCategoryKey(categoryKey));
     });
   }
 
@@ -808,7 +824,36 @@
     });
   }
 
-  function openTemplateCreator() {
+  // Выпадающий список кошельков берётся из БД.
+  function renderWalletDropdown() {
+    const db = DB.get();
+    if (!db.wallets.some(w => w.id === addWalletId)) addWalletId = getDefaultWallet(db).id;
+    const current = db.wallets.find(w => w.id === addWalletId);
+    document.getElementById('addWalletField').querySelector('.form-field-text').textContent = current.name;
+    document.getElementById('addWalletDropdown').innerHTML = db.wallets.map(w => `
+      <div class="wallet-option${w.id === addWalletId ? ' selected' : ''}" data-wallet="${escapeHtml(w.id)}">
+        ${escapeHtml(w.name)} · ${formatNumber(w.balance)} ₽
+      </div>`).join('');
+  }
+
+  const addWalletField = document.getElementById('addWalletField');
+  const addWalletDropdown = document.getElementById('addWalletDropdown');
+  addWalletField.addEventListener('click', (event) => {
+    event.stopPropagation();
+    addWalletDropdown.classList.toggle('show');
+  });
+  addWalletDropdown.addEventListener('click', (event) => {
+    const option = event.target.closest('.wallet-option');
+    if (!option) return;
+    addWalletId = option.dataset.wallet;
+    renderWalletDropdown();
+    addWalletDropdown.classList.remove('show');
+  });
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.wallet-dropdown').forEach(dropdown => dropdown.classList.remove('show'));
+  });
+
+  document.getElementById('addTemplateBtn').addEventListener('click', () => {
     templateOverlayMode = 'create';
     templateAmount = '';
     templateCategoryKey = 'other';
@@ -817,25 +862,23 @@
     selectCategoryInGrid('templateCategoryGrid', '');
     document.getElementById('templateCategoryGrid').classList.remove('show');
     openOverlay(templateOverlay);
-  }
-
-  document.getElementById('addTemplateBtn').addEventListener('click', openTemplateCreator);
+  });
 
   document.getElementById('navAddBtn').addEventListener('click', () => {
     addAmount = '';
     addCategoryKey = null;
+    addWalletId = getDefaultWallet().id;
     updateAddDisplay();
     document.getElementById('addCategoryField').querySelector('.form-field-text').textContent = 'Выберите категорию';
     selectCategoryInGrid('categoryGrid', '');
     document.getElementById('categoryGrid').classList.remove('show');
-    syncCurrentWalletUI();
+    renderWalletDropdown();
     openOverlay(addOverlay);
   });
 
   document.getElementById('addCategoryField').addEventListener('click', () => {
     document.getElementById('categoryGrid').classList.toggle('show');
   });
-
   document.getElementById('templateCategoryField').addEventListener('click', () => {
     document.getElementById('templateCategoryGrid').classList.toggle('show');
   });
@@ -844,87 +887,64 @@
     addCategoryKey = key;
     document.getElementById('addCategoryField').querySelector('.form-field-text').textContent = getCategoryLabel(key);
   });
-
   bindCategoryGrid('templateCategoryGrid', key => {
     templateCategoryKey = key;
     document.getElementById('templateCategoryText').textContent = getCategoryLabel(key);
   });
 
+  // Подтверждение в оверлее шаблона
   document.getElementById('templateConfirmBtn').addEventListener('click', () => {
-    const amount = parseInt(templateAmount) || 0;
+    const amount = parseAmount(templateAmount);
     if (!(amount > 0)) return;
 
     if (templateOverlayMode === 'create') {
-      state.templates.unshift({ amount, category: templateCategoryKey || 'other' });
-      persistAppState();
-      renderTemplates();
-      closeOverlay(templateOverlay);
-      return;
+      if (!tryDB(() => DB.addTemplate({ categoryKey: templateCategoryKey || 'other', amount }))) return;
+    } else {
+      const wallet = getDefaultWallet();
+      if (!tryDB(() => DB.addTransaction({ categoryKey: templateCategoryKey || 'other', amount, walletId: wallet.id }))) return;
     }
-
-    addTransaction({ category: templateCategoryKey || 'other', amount });
+    templateAmount = '';
     closeOverlay(templateOverlay);
   });
 
+  // Подтверждение в оверлее «Добавить трату»
   document.getElementById('addConfirmBtn').addEventListener('click', () => {
-    addTransaction({
-      category: addCategoryKey ?? 'other',
-      amount: parseInt(addAmount) || 0
-    });
+    const amount = parseAmount(addAmount);
+    if (!(amount > 0)) return;
+    const tx = tryDB(() => DB.addTransaction({
+      categoryKey: addCategoryKey ?? 'other',
+      amount,
+      walletId: addWalletId
+    }));
+    if (!tx) return;
+    addAmount = '';
     closeOverlay(addOverlay);
   });
 
-  setupWalletDropdown('addWalletField', 'addWalletDropdown');
-  document.addEventListener('click', () => {
-    document.querySelectorAll('.wallet-dropdown').forEach(dropdown => dropdown.classList.remove('show'));
+  // Клавиатуры
+  document.querySelectorAll('#templateKeypad .key-btn[data-key]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      templateAmount = keypadPress(templateAmount, btn.dataset.key);
+      updateTemplateDisplay();
+    });
+  });
+  document.getElementById('templateDeleteBtn').addEventListener('click', () => {
+    templateAmount = templateAmount.slice(0, -1);
+    updateTemplateDisplay();
   });
 
-  // Рендер транзакций
-  function renderTransactions() {
-    const list = document.getElementById('transactionList');
-    list.innerHTML = '';
-
-    if (!state.transactions.length) {
-      const empty = document.createElement('div');
-      empty.className = 'transactions-empty';
-      empty.textContent = 'Здесь пока пусто. Добавьте первую трату — она появится здесь.';
-      list.appendChild(empty);
-      return;
-    }
-    state.transactions.forEach(t => {
-        const noteStr = t.note ? ' · ' + escapeHtml(t.note) : '';
-
-      const item = document.createElement('div');
-      item.className = 'transaction-item';
-      item.innerHTML = `
-        <div class="transaction-left">
-          <div class="transaction-icon">${getCategoryIcon(t.category)}</div>
-          <div class="transaction-info">
-            <h4>${getCategoryLabel(t.category)}</h4>
-            <p>${t.date}${noteStr}</p>
-          </div>
-        </div>
-        <div class="transaction-amount">-${formatNumber(t.amount)} ₽</div>
-      `;
-      list.appendChild(item);
+  document.querySelectorAll('#addKeypad .key-btn[data-key]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      addAmount = keypadPress(addAmount, btn.dataset.key);
+      updateAddDisplay();
     });
-  }
+  });
+  document.getElementById('addDeleteBtn').addEventListener('click', () => {
+    addAmount = addAmount.slice(0, -1);
+    updateAddDisplay();
+  });
 
-  // ===== ЛОГИКА ОВЕРЛЕЕВ =====
-  const templateOverlay = document.getElementById('templateOverlay');
-  const addOverlay = document.getElementById('addOverlay');
-
-  function openOverlay(overlay) {
-    overlay.classList.add('active');
-  }
-
-  function closeOverlay(overlay) {
-    overlay.classList.remove('active');
-  }
-
-
-  // Закрытие оверлеев
-  // Крестик в калькуляторе -> заглушка «Очистить траты?»
+  // ===== КРЕСТИК В КАЛЬКУЛЯТОРЕ → «Очистить траты?» =====
   const clearModal = document.getElementById('clearModal');
   let clearTarget = null; // какой калькулятор сейчас закрываем
 
@@ -959,63 +979,26 @@
   clearModal.addEventListener('click', (e) => {
     if (e.target === clearModal) hideClearModal();
   });
-  // ===== КЛАВИАТУРА =====
-  let templateAmount = '65000';
-  let addAmount = '';
 
-  function updateTemplateDisplay() {
-    const val = templateAmount || '0';
-    const num = parseFloat(val);
-    document.getElementById('templateAmountDisplay').textContent = formatNumber(Math.floor(num)) + ' ₽';
-  }
-
-  function updateAddDisplay() {
-    const val = addAmount || '0';
-    const num = parseFloat(val);
-    document.getElementById('addAmountDisplay').textContent = formatNumber(Math.floor(num)) + ' ₽';
-  }
-
-  // Клавиатура шаблона
-  document.querySelectorAll('#templateKeypad .key-btn[data-key]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const key = btn.dataset.key;
-      if (key === '.') {
-        if (!templateAmount.includes('.')) templateAmount += '.';
-      } else {
-        if (templateAmount === '0') templateAmount = key;
-        else templateAmount += key;
-      }
-      updateTemplateDisplay();
-    });
+  // ===== ЛИМИТ НА МЕСЯЦ =====
+  document.getElementById('monthlyLimitButton').addEventListener('click', () => {
+    const current = DB.get().settings.monthlyLimit || '';
+    const raw = window.prompt('Укажите месячный лимит трат (₽). Пустое значение — убрать лимит:', current);
+    if (raw === null) return;
+    const text = String(raw).replace(/\s/g, '').replace(',', '.');
+    if (text === '' || Number(text) === 0) {
+      tryDB(() => DB.setSettings({ monthlyLimit: null }));
+      return;
+    }
+    const amount = Number(text);
+    if (!Number.isFinite(amount) || amount < 0) {
+      window.alert('Введите сумму больше нуля.');
+      return;
+    }
+    tryDB(() => DB.setSettings({ monthlyLimit: amount }));
   });
 
-  document.getElementById('templateDeleteBtn').addEventListener('click', () => {
-    templateAmount = templateAmount.slice(0, -1);
-    updateTemplateDisplay();
-  });
-
-  // Клавиатура добавления
-  document.querySelectorAll('#addKeypad .key-btn[data-key]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const key = btn.dataset.key;
-      if (key === '.') {
-        if (!addAmount.includes('.')) addAmount += '.';
-      } else {
-        if (addAmount === '0') addAmount = key;
-        else addAmount += key;
-      }
-      updateAddDisplay();
-    });
-  });
-
-  document.getElementById('addDeleteBtn').addEventListener('click', () => {
-    addAmount = addAmount.slice(0, -1);
-    updateAddDisplay();
-  });
-
-  // Кошелёк: в приложении доступен только текущий основной кошелёк.
-
-  // ===== НАВИГАЦИЯ =====
+  // ===== НАВИГАЦИЯ И ПРОЧЕЕ =====
   document.querySelectorAll('.nav-item').forEach(item => {
     item.addEventListener('click', () => {
       document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
@@ -1023,19 +1006,21 @@
     });
   });
 
-    document.getElementById('allTransactionsBtn').addEventListener('click', () => {
+  document.getElementById('allTransactionsBtn').addEventListener('click', () => {
     alert('Полный список операций будет реализован в следующем этапе');
   });
 
-  // ===== КНОПКА ПРОФИЛЯ — СКРЫТЬ/ПОКАЗАТЬ ПЕРСОНАЖА =====
-  const profileBtn = document.getElementById('profileBtn');
+  // Кнопка в углу — скрыть/показать персонажа
   const rightPanel = document.getElementById('rightPanel');
-  
-  profileBtn.addEventListener('click', () => {
+  document.getElementById('profileBtn').addEventListener('click', () => {
     rightPanel.classList.toggle('hidden');
   });
-// ===== ЗАГЛУШКА ПРОФИЛЯ (кнопка «Профиль» в нижней навигации) =====
+
+  // ===== ПРОФИЛЬ (кнопка «Профиль» в нижней навигации) =====
   const profileModal = document.getElementById('profileModal');
+  const profileNavBtn = document.querySelector('.nav-item[data-page="profile"]');
+  const profileCard = profileModal.querySelector('.profile-card');
+  const profileBody = document.getElementById('profileBody');
 
   function closeProfileModal() {
     profileModal.classList.remove('active');
@@ -1043,10 +1028,6 @@
     document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
     document.querySelector('.nav-item[data-page="home"]').classList.add('active');
   }
-
-  const profileNavBtn = document.querySelector('.nav-item[data-page="profile"]');
-  const profileCard = profileModal.querySelector('.profile-card');
-  const profileBody = document.getElementById('profileBody');
 
   // Ставим окно над кнопкой «Профиль», стрелочка смотрит на её центр
   function positionProfilePopover() {
@@ -1071,19 +1052,22 @@
     profileModal.classList.add('active');
     positionProfilePopover();
   });
-
   window.addEventListener('resize', () => {
     if (profileModal.classList.contains('active')) positionProfilePopover();
   });
-
   document.getElementById('profileCloseBtn').addEventListener('click', closeProfileModal);
   profileModal.addEventListener('click', (e) => {
     if (e.target === profileModal) closeProfileModal();
   });
 
+  // «Выйти» = стереть аккаунт и все данные, показать онбординг заново
   document.getElementById('profileLogoutBtn').addEventListener('click', () => {
-    // TODO: выход из аккаунта
     closeProfileModal();
+    tryDB(() => DB.reset());
+    // Ключи старой версии — чтобы миграция не воскресила прежние данные.
+    S.LEGACY_KEYS.concat(['kopeechka_onboarding', 'kopeechka_onboarding_draft'])
+      .forEach(key => { try { localStorage.removeItem(key); } catch (_) {} });
+    window.location.reload();
   });
 
   // Esc закрывает заглушки
@@ -1093,363 +1077,166 @@
     else if (profileModal.classList.contains('active')) closeProfileModal();
   });
 
-  // ===== ОНБОРДИНГ / РЕГИСТРАЦИЯ =====
+  // ============================================================
+  //  ОНБОРДИНГ / РЕГИСТРАЦИЯ
+  //  Ответы сразу пишутся в БД (user + кошелёк), отдельного «черновика» нет:
+  //  если страницу закрыть на середине, выбранное восстановится.
+  // ============================================================
+  const onboarding = document.getElementById('onboarding');
+  const screens = document.querySelectorAll('.onboarding-screen');
+  const stepDots = document.querySelectorAll('.step-dot');
 
-const ONBOARDING_KEY = 'kopeechka_onboarding';
-const USER_KEY = 'kopeechka_user';
+  function showScreen(index) {
+    screens.forEach(s => s.classList.remove('active'));
+    const target = document.querySelector(`.onboarding-screen[data-screen="${index}"]`);
+    if (target) target.classList.add('active');
 
-// Генерация авто-имени
-function generateUsername() {
-  const prefix = 'user';
-  const suffix = Math.floor(Math.random() * 9000 + 1000);
-  return prefix + suffix;
-}
+    stepDots.forEach((dot, i) => {
+      dot.classList.toggle('active', i <= Math.min(index, 4));
+    });
 
-// Данные онбординга
-const onboardingData = {
-  username: generateUsername(),
-  walletName: 'Основной',
-  walletBalance: 0,
-  gender: null,
-  categories: [],
-  companion: 'green-female'
-};
-
-// DOM элементы
-const onboarding = document.getElementById('onboarding');
-const screens = document.querySelectorAll('.onboarding-screen');
-const stepDots = document.querySelectorAll('.step-dot');
-
-// Проверка при загрузке
-function checkOnboarding() {
-  let completed = localStorage.getItem(ONBOARDING_KEY);
-  const existingUser = localStorage.getItem(USER_KEY);
-  // Совместимость с ранее созданными аккаунтами: наличие сохранённого профиля
-  // означает, что пользователь уже прошёл регистрацию.
-  if (completed !== 'true' && existingUser) {
-    try {
-      const parsedUser = JSON.parse(existingUser);
-      if (parsedUser && typeof parsedUser === 'object' && parsedUser.username) {
-        completed = 'true';
-        localStorage.setItem(ONBOARDING_KEY, 'true');
-      }
-    } catch (e) { console.warn('Не удалось проверить сохранённый аккаунт', e); }
+    // Режим компаньона скрывает шаги и фонового персонажа
+    onboarding.classList.toggle('companion-mode', index === 4);
   }
-  const draft = localStorage.getItem('kopeechka_onboarding_draft');
-  if (completed !== 'true' && draft) {
-    try {
-      const savedDraft = JSON.parse(draft);
-      Object.assign(onboardingData, savedDraft);
-      walletInputValue = String(savedDraft.walletBalance || 0);
-      updateWalletDisplay();
-      if (savedDraft.gender) document.querySelectorAll('.gender-card').forEach(c => c.classList.toggle('selected', c.dataset.gender === savedDraft.gender));
-      if (Array.isArray(savedDraft.categories)) document.querySelectorAll('.category-item').forEach(c => c.classList.toggle('selected', savedDraft.categories.includes(c.dataset.category)));
-      if (savedDraft.companion) document.querySelectorAll('.companion-tile').forEach(c => c.classList.toggle('selected', c.dataset.companion === savedDraft.companion));
-    } catch (e) { console.warn('Не удалось восстановить анкету', e); }
-  }
-  if (completed === 'true') {
+
+  function hideOnboarding() {
     onboarding.classList.add('hidden');
-    setTimeout(() => onboarding.style.display = 'none', 400);
-    loadUserData();
-  } else {
-    showScreen(0);
+    setTimeout(() => { onboarding.style.display = 'none'; }, 400);
   }
-}
 
-// Показать экран
-function showScreen(index) {
-  screens.forEach(s => s.classList.remove('active'));
-  const target = document.querySelector(`.onboarding-screen[data-screen="${index}"]`);
-  if (target) target.classList.add('active');
+  // Подставить уже сохранённые ответы в экраны анкеты.
+  function restoreOnboardingDraft() {
+    const db = DB.get();
+    const user = db.user;
+    const wallet = getDefaultWallet(db);
 
-  stepDots.forEach((dot, i) => {
-    dot.classList.toggle('active', i <= Math.min(index, 4));
-  });
+    walletInputValue = wallet && Number(wallet.balance) > 0 ? String(wallet.balance) : '0';
+    updateWalletDisplay();
 
-  // Переключаем режим компаньона (скрываем шаги и фоновый персонаж)
-  onboarding.classList.toggle('companion-mode', index === 4);
-}
+    document.querySelectorAll('.gender-card').forEach(c =>
+      c.classList.toggle('selected', c.dataset.gender === user.gender));
 
-// Сохранить данные
-function saveUserData() {
-  localStorage.setItem(USER_KEY, JSON.stringify(onboardingData));
-}
+    const preferred = user.preferredCategories || [];
+    document.querySelectorAll('.category-item').forEach(c =>
+      c.classList.toggle('selected', preferred.includes(resolveCategoryKey(c.dataset.category))));
 
-// Загрузить данные
-function loadUserData() {
-  const data = localStorage.getItem(USER_KEY);
-  if (data) {
-    try {
-      const parsed = JSON.parse(data);
-      if (parsed && typeof parsed === 'object') {
-        Object.assign(onboardingData, parsed);
-        console.log('Загружен пользователь:', parsed);
-        applyUserDataToUI(parsed);
-        if (parsed.walletBalance !== undefined && (!state.walletBalance || state.walletBalance === 0)) {
-          state.walletBalance = Number(parsed.walletBalance) || 0;
-          persistAppState();
-          const walletNode = document.getElementById('walletBalance');
-          if (walletNode) walletNode.textContent = formatNumber(state.walletBalance) + ' ₽';
-        }
-      }
-    } catch (error) { console.warn('Не удалось загрузить аккаунт', error); }
+    document.querySelectorAll('.companion-tile').forEach(c =>
+      c.classList.toggle('selected', c.dataset.companion === user.companion));
   }
-}
 
-// Применить данные к основному интерфейсу
-function applyUserDataToUI(data) {
-  // Обновить приветствие
-  const greeting = document.querySelector('.greeting');
-  if (greeting && data.username) {
-    greeting.textContent = `Привет, ${data.username}`;
-  }
-  
-  // Обновить баланс кошелька
-  const walletBalance = document.getElementById('walletBalance');
-  if (walletBalance && data.walletBalance !== undefined) {
-    walletBalance.textContent = formatNumber(data.walletBalance) + ' ₽';
-  }
-  if (data.username) {
-    const profileName = document.querySelector('.profile-name');
-    if (profileName) profileName.textContent = data.username;
-  }
-  
-  // Обновить приоритетные категории в шаблонах
-  if (data.categories && data.categories.length > 0) {
-    reorderTemplates(data.categories);
-  }
-}
-
-// Переупорядочить шаблоны по приоритету
-function reorderTemplates(priorityCategories) {
-  const grid = document.getElementById('templatesGrid');
-  if (!grid) return;
-  
-  const cards = Array.from(grid.querySelectorAll('.template-card'));
-  const categoryMap = {
-    'housing': 'Квартира',
-    'groceries': 'Продукты',
-    'transport': 'Такси',
-    'entertainment': 'Развлечения',
-    'telecom': 'Телесвязь'
-  };
-  
-  priorityCategories.forEach((cat, index) => {
-    const name = categoryMap[cat];
-    const card = cards.find(c => c.dataset.category === name);
-    if (card && index < cards.length) {
-      grid.insertBefore(card, grid.children[index]);
-    }
-  });
-}
-
-// Завершить онбординг
-function finishOnboarding() {
-  saveUserData();
-  state.walletBalance = Number(onboardingData.walletBalance) || 0;
-  persistAppState();
-  localStorage.setItem(ONBOARDING_KEY, 'true');
-  localStorage.removeItem('kopeechka_onboarding_draft');
-  onboarding.classList.add('hidden');
-  setTimeout(() => {
-    onboarding.style.display = 'none';
-    applyUserDataToUI(onboardingData);
-    applyCompanionToMainScreen(); // ← добавь эту строку
-  }, 400);
-}
-
-// Форматирование числа
-function formatNumber(num) {
-  return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-}
-
-// ===== ШАГ 0: Приветствие =====
-document.getElementById('onboardStart').addEventListener('click', () => {
-  showScreen(1);
-});
-
-document.getElementById('onboardSkip').addEventListener('click', () => {
-  finishOnboarding();
-});
-
-// ===== ШАГ 1: Кошелёк с клавиатурой =====
-let walletInputValue = '0';
-
-function updateWalletDisplay() {
-  const num = parseFloat(walletInputValue) || 0;
-  document.getElementById('walletInputDisplay').textContent = formatNumber(Math.floor(num)) + ' ₽';
-}
-
-document.querySelectorAll('#walletKeypad .key-btn[data-key]').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const key = btn.dataset.key;
-    if (key === '.') {
-      if (!walletInputValue.includes('.')) walletInputValue += '.';
+  function checkOnboarding() {
+    if (DB.get().user.onboardingDone) {
+      hideOnboarding();
     } else {
-      if (walletInputValue === '0') walletInputValue = key;
-      else walletInputValue += key;
+      restoreOnboardingDraft();
+      showScreen(0);
     }
+  }
+
+  function finishOnboarding() {
+    tryDB(() => DB.setUser({
+      onboardingDone: true,
+      companion: DB.get().user.companion || 'green-female'
+    }));
+    hideOnboarding();
+  }
+
+  // ШАГ 0: приветствие
+  document.getElementById('onboardStart').addEventListener('click', () => showScreen(1));
+  document.getElementById('onboardSkip').addEventListener('click', finishOnboarding);
+
+  // ШАГ 1: первый кошелёк
+  let walletInputValue = '0';
+
+  function updateWalletDisplay() {
+    document.getElementById('walletInputDisplay').textContent = formatInput(walletInputValue) + ' ₽';
+  }
+
+  document.querySelectorAll('#walletKeypad .key-btn[data-key]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      walletInputValue = keypadPress(walletInputValue, btn.dataset.key);
+      updateWalletDisplay();
+    });
+  });
+
+  document.getElementById('walletDeleteBtn').addEventListener('click', () => {
+    walletInputValue = walletInputValue.slice(0, -1);
+    if (walletInputValue === '') walletInputValue = '0';
     updateWalletDisplay();
   });
-});
 
-document.getElementById('walletDeleteBtn').addEventListener('click', () => {
-  walletInputValue = walletInputValue.slice(0, -1);
-  if (walletInputValue === '' || walletInputValue === '-') walletInputValue = '0';
-  updateWalletDisplay();
-});
+  function saveWalletAndNext() {
+    const amount = parseAmount(walletInputValue);
+    const wallet = getDefaultWallet();
+    if (!tryDB(() => DB.setWalletBalance(wallet.id, amount))) return;
+    showScreen(2);
+  }
+  document.getElementById('walletConfirmBtn').addEventListener('click', saveWalletAndNext);
+  document.getElementById('onboardWalletNext').addEventListener('click', saveWalletAndNext);
 
-document.getElementById('walletConfirmBtn').addEventListener('click', () => {
-  const amount = parseFloat(walletInputValue) || 0;
-  onboardingData.walletBalance = amount;
-  localStorage.setItem('kopeechka_onboarding_draft', JSON.stringify(onboardingData));
-  showScreen(2);
-});
-
-document.getElementById('onboardWalletNext').addEventListener('click', () => {
-  const amount = parseFloat(walletInputValue) || 0;
-  onboardingData.walletBalance = amount;
-  localStorage.setItem('kopeechka_onboarding_draft', JSON.stringify(onboardingData));
-  showScreen(2);
-});
-
-// ===== ШАГ 2: Пол =====
-document.querySelectorAll('.gender-card').forEach(card => {
-  card.addEventListener('click', () => {
-    document.querySelectorAll('.gender-card').forEach(c => c.classList.remove('selected'));
-    card.classList.add('selected');
-    onboardingData.gender = card.dataset.gender;
-    localStorage.setItem('kopeechka_onboarding_draft', JSON.stringify(onboardingData));
-  });
-});
-
-document.getElementById('onboardGenderNext').addEventListener('click', () => {
-  if (!onboardingData.gender) {
-    document.querySelectorAll('.gender-card').forEach(c => {
-      c.style.borderColor = '#ff6b6b';
-      setTimeout(() => c.style.borderColor = '', 1000);
+  // ШАГ 2: пол
+  document.querySelectorAll('.gender-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.gender-card').forEach(c => c.classList.remove('selected'));
+      card.classList.add('selected');
+      tryDB(() => DB.setUser({ gender: card.dataset.gender }));
     });
-    return;
-  }
-  showScreen(3);
-});
-
-// ===== ШАГ 3: Категории =====
-document.querySelectorAll('.category-item').forEach(item => {
-  item.addEventListener('click', () => {
-    item.classList.toggle('selected');
-    updateSelectedCategories();
   });
-});
 
-function updateSelectedCategories() {
-  onboardingData.categories = Array.from(document.querySelectorAll('.category-item.selected'))
-    .map(item => item.dataset.category);
-  localStorage.setItem('kopeechka_onboarding_draft', JSON.stringify(onboardingData));
-}
-
-document.getElementById('onboardCategoriesNext').addEventListener('click', () => {
-  showScreen(4);
-});
-
-document.getElementById('onboardCategoriesAuto').addEventListener('click', () => {
-  // Автоматический выбор популярных категорий
-  const autoCategories = ['groceries', 'transport', 'entertainment'];
-  document.querySelectorAll('.category-item').forEach(item => {
-    item.classList.toggle('selected', autoCategories.includes(item.dataset.category));
-  });
-  updateSelectedCategories();
-  setTimeout(() => showScreen(4), 300);
-});
-
-// ===== ШАГ 4: Компаньон =====
-
-// Клик для выбора компаньона
-document.querySelectorAll('.companion-tile').forEach(tile => {
-  tile.addEventListener('click', () => {
-    document.querySelectorAll('.companion-tile').forEach(t => t.classList.remove('selected'));
-    tile.classList.add('selected');
-    onboardingData.companion = tile.dataset.companion;
-    localStorage.setItem('kopeechka_onboarding_draft', JSON.stringify(onboardingData));
-  });
-});
-
-document.getElementById('onboardCompanionNext').addEventListener('click', () => {
-  showScreen(5);
-});
-
-// ===== ШАГ 5: Финал =====
-document.getElementById('onboardFinish').addEventListener('click', () => {
-  finishOnboarding();
-});
-
-// ===== КНОПКА "ВЫЙТИ" В ПРОФИЛЕ =====
-const logoutBtn = document.querySelector('.profile-logout');
-
-if (logoutBtn) {
-  logoutBtn.addEventListener('click', () => {
-    // Закрываем профиль, если открыт
-    const profileModal = document.getElementById('profileModal');
-    if (profileModal) profileModal.classList.remove('active');
-
-    // Очищаем данные аккаунта из localStorage
-    localStorage.removeItem('kopeechka_onboarding');
-    localStorage.removeItem('kopeechka_user');
-    localStorage.removeItem(APP_STATE_KEY);
-    localStorage.removeItem('kopeechka_onboarding_draft');
-
-    // Перезагружаем страницу — появится онбординг
-    window.location.reload();
-  });
-}
-
-// ===== СМЕНА ПЕРСОНАЖА НА ГЛАВНОМ ЭКРАНЕ =====
-const companionImages = {
-  'green-female': 'companion_green_female.png',
-  'green-male': 'companion_green_male.png',
-  'purple-male': 'companion_purple_male.png',
-  'purple-female': 'companion_purple_female.png'
-};
-
-function applyCompanionToMainScreen() {
-  const data = JSON.parse(localStorage.getItem(USER_KEY) || '{}');
-  const companionKey = data.companion || 'green-female';
-  const imagePath = companionImages[companionKey];
-  
-  if (imagePath) {
-    const characterImage = document.querySelector('.character-image');
-    if (characterImage) {
-      characterImage.style.backgroundImage = `url('${imagePath}')`;
-    }
-  }
-}
-
-// Вызови эту функцию после загрузки страницы
-document.addEventListener('DOMContentLoaded', () => {
-  applyCompanionToMainScreen();
-});
-
-// Лимит задаётся самим пользователем с главного экрана.
-const monthlyLimitButton = document.getElementById('monthlyLimitButton');
-if (monthlyLimitButton) {
-  monthlyLimitButton.addEventListener('click', () => {
-    const raw = window.prompt('Укажите месячный лимит трат (₽):', state.monthlyLimit || '');
-    if (raw === null) return;
-    const amount = Number(String(raw).replace(/\\s/g, '').replace(',', '.'));
-    if (!Number.isFinite(amount) || amount <= 0) {
-      window.alert('Введите сумму больше нуля.');
+  document.getElementById('onboardGenderNext').addEventListener('click', () => {
+    if (!DB.get().user.gender) {
+      document.querySelectorAll('.gender-card').forEach(c => {
+        c.style.borderColor = '#ff6b6b';
+        setTimeout(() => c.style.borderColor = '', 1000);
+      });
       return;
     }
-    state.monthlyLimit = amount;
-    updateUI();
+    showScreen(3);
   });
-}
 
-// Запуск
-checkOnboarding();
+  // ШАГ 3: категории
+  function saveSelectedCategories() {
+    const selected = Array.from(document.querySelectorAll('.category-item.selected'))
+      .map(item => item.dataset.category);
+    tryDB(() => DB.setUser({ preferredCategories: selected }));
+  }
 
-  // Инициализация
-  updateUI();
+  document.querySelectorAll('.category-item').forEach(item => {
+    item.addEventListener('click', () => {
+      item.classList.toggle('selected');
+      saveSelectedCategories();
+    });
+  });
+
+  document.getElementById('onboardCategoriesNext').addEventListener('click', () => showScreen(4));
+
+  document.getElementById('onboardCategoriesAuto').addEventListener('click', () => {
+    const auto = ['groceries', 'transport', 'entertainment'];
+    document.querySelectorAll('.category-item').forEach(item => {
+      item.classList.toggle('selected', auto.includes(item.dataset.category));
+    });
+    saveSelectedCategories();
+    setTimeout(() => showScreen(4), 300);
+  });
+
+  // ШАГ 4: компаньон
+  document.querySelectorAll('.companion-tile').forEach(tile => {
+    tile.addEventListener('click', () => {
+      document.querySelectorAll('.companion-tile').forEach(t => t.classList.remove('selected'));
+      tile.classList.add('selected');
+      tryDB(() => DB.setUser({ companion: tile.dataset.companion }));
+    });
+  });
+
+  document.getElementById('onboardCompanionNext').addEventListener('click', () => showScreen(5));
+
+  // ШАГ 5: финал
+  document.getElementById('onboardFinish').addEventListener('click', finishOnboarding);
+
+  // ===== ЗАПУСК =====
+  DB.subscribe(render);   // любая запись в БД перерисовывает интерфейс
+  render();
+  checkOnboarding();
 </script>
 </body>
 </html>
